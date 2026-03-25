@@ -10,7 +10,7 @@
 
 ## About Me
 
-I'm an aspiring developer focused on **Web Development**, **AI/ML**, and **FinTech**. I enjoy building products that solve real problems — currently learning backend development and machine learning while working on projects that sit at the intersection of finance and technology.
+I'm an aspiring developer focused on **Web Development**, **AI/ML**, and **FinTech**. I enjoy building products that solve real problems, currently learning backend development and machine learning while working on projects that sit at the intersection of finance and technology.
 
 - Working on **full-stack web and AI/ML projects**
 - Learning **machine learning** and **backend development**
@@ -94,6 +94,6 @@ I'm an aspiring developer focused on **Web Development**, **AI/ML**, and **FinTe
 
 ## Fun Fact
 
-> ⚡ *Once wrote a Python script to send mass emails for an international event — and got my Gmail temporarily locked by Google. Lesson learned.*
+> *Once wrote a Python script to send mass emails for an international event and got my Gmail temporarily locked by Google. Lesson learned.*
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=110&color=gradient&text=Thanks%20for%20Visiting&section=footer&reversal=false&textBg=false&fontColor=000000&fontSize=45&fontAlign=49&descAlign=55" />
